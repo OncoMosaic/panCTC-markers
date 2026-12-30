@@ -1,0 +1,155 @@
+GSM	Predicted_Cell_Type	CTC_supported	CTC_support_reason	QC_pass	n_counts	n_genes	CTC_score	TM4SF1_TNFRSF12A_score	epithelial_score	endothelial_genes	endothelial_flag	stromal_genes	stromal_flag	label_method	SingleR_label	SingleR_low_confidence	Anchor_label	upload	t1_class	accession	group	qc_paper	t2_copykat	t2_copykat_aneuploid_runs	t2_scevan	t2_consensus
+GSM5943762	CTC	False	endothelial flag; stromal flag	True	13870.0	6422	0.052	0.0	0.119	2	True	2	True	SingleR	CTC	False	CTC	a	CTC not supported	GSE198291	a	True	diploid	0.0	normal	CNV_consensus_normal
+GSM5943763	Platelet			True	448304.0	2658	0.02	0.0	0.045	0	False	0	False	SingleR	Platelet	False	CTC	a	Platelet	GSE198291	a	True	diploid	4.0	normal	CNV_consensus_normal
+GSM5943764	Platelet			True	413198.0	3859	0.0	0.0	0.0	0	False	0	False	SingleR	Platelet	False	CTC	a	Platelet	GSE198291	a	True	diploid	4.0	normal	CNV_consensus_normal
+GSM5943765	Platelet			True	307381.0	3562	0.0	0.0	0.0	0	False	0	False	SingleR	Platelet	False	CTC	a	Platelet	GSE198291	a	True	diploid	4.0	normal	CNV_consensus_normal
+GSM5943766	Platelet			True	302359.0	3045	0.0	0.0	0.0	0	False	0	False	SingleR	Platelet	False	CTC	a	Platelet	GSE198291	a	True	diploid	4.0	normal	CNV_consensus_normal
+GSM5943767	Platelet			True	296153.0	2965	0.0	0.0	0.0	0	False	0	False	SingleR	Platelet	False	CTC	a	Platelet	GSE198291	a	True	diploid	4.0	normal	CNV_consensus_normal
+GSM5943768	Platelet			True	268388.0	2773	0.017	0.0	0.038	0	False	1	False	SingleR	Platelet	False	CTC	a	Platelet	GSE198291	a	True	diploid	4.0	normal	CNV_consensus_normal
+GSM5943769	Platelet			True	244412.0	3035	0.0	0.0	0.0	0	False	0	False	SingleR	Platelet	False	CTC	a	Platelet	GSE198291	a	True	diploid	4.0	normal	CNV_consensus_normal
+GSM5943770	CTC	False	CTC score below cutoff; epithelial score below cutoff	True	95027.0	3291	0.0	0.0	0.0	1	False	0	False	SingleR	CTC	False	CTC	a	CTC not supported	GSE198291	a	True	diploid	2.0	normal	CNV_consensus_normal
+GSM5943772	Platelet			True	350033.0	2542	0.0	0.0	0.0	1	False	1	False	SingleR	Platelet	True	CD4 TCM	a	Platelet	GSE198291	a	True	diploid	1.0	normal	CNV_consensus_normal
+GSM5943774	CTC	False	CTC score below cutoff	True	37743.0	3898	0.037	0.0	0.084	0	False	1	False	SingleR	CTC	False	CTC	a	CTC not supported	GSE198291	a	True	diploid	0.0	normal	CNV_consensus_normal
+GSM5943775	CTC	False	CTC score below cutoff; epithelial score below cutoff	True	12075.0	2803	0.0	0.0	0.0	0	False	1	False	SingleR	CTC	False	CTC	a	CTC not supported	GSE198291	a	True	diploid	0.0	normal	CNV_consensus_normal
+GSM5943776	CTC	True	supported	True	12929.0	2189	0.118	0.0	0.168	0	False	0	False	SingleR	CTC	False	CTC	a	supported CTC	GSE198291	a	True	diploid	0.0	normal	CNV_consensus_normal
+GSM5943777	Platelet			True	2159913.0	6349	0.0	0.0	0.0	0	False	2	True	SingleR	Platelet	True	CTC	a	Platelet	GSE198291	a	True	diploid	1.0	normal	CNV_consensus_normal
+GSM5643160	CD8 TEM			True	2148786.0	2718	0.0	0.0	0.0	0	False	0	False	SingleR	CD8 TEM	False	CD8 TEM	a	PBMC types	GSE186288	a	True	diploid	0.0	normal	CNV_consensus_normal
+GSM5643175	CD14 Mono			True	1303397.0	2238	0.01	0.0	0.023	0	False	0	False	SingleR	CD14 Mono	False	CD8 TEM	a	PBMC types	GSE186288	a	True	diploid	0.0	normal	CNV_consensus_normal
+GSM4290896	Platelet			True	358327.0	14393	0.0	0.0	0.0	6	True	4	True	SingleR	Platelet	False	CTC	b_GSE144561_PDAC	Platelet	GSE144561	b	True				
+GSM4290897	Platelet			True	352206.0	14896	0.0	0.0	0.0	5	True	5	True	SingleR	Platelet	False	CTC	b_GSE144561_PDAC	Platelet	GSE144561	b	True				
+GSM4290898	Platelet			True	564756.0	7622	0.0	0.0	0.0	0	False	1	False	SingleR	Platelet	False	CTC	b_GSE144561_PDAC	Platelet	GSE144561	b	True				
+GSM4290899	Platelet			True	135962.0	15285	0.0	0.0	0.0	5	True	4	True	SingleR	Platelet	False	NK	b_GSE144561_PDAC	Platelet	GSE144561	b	True				
+GSM4290900	CD14 Mono			True	223687.0	14217	0.0	0.0	0.0	5	True	5	True	SingleR	CD14 Mono	False	CD14 Mono	b_GSE144561_PDAC	PBMC types	GSE144561	b	True				
+GSM4290901	CD14 Mono			True	820981.0	16457	0.0	0.0	0.0	3	True	3	True	SingleR	CD14 Mono	False	CD14 Mono	b_GSE144561_PDAC	PBMC types	GSE144561	b	True				
+GSM4290902	Platelet			True	487702.0	13994	0.0	0.0	0.0	1	False	4	True	SingleR	Platelet	False	CTC	b_GSE144561_PDAC	Platelet	GSE144561	b	True				
+GSM4290903	Platelet			True	131533.0	14356	0.0	0.0	0.0	3	True	4	True	SingleR	Platelet	False	CD14 Mono	b_GSE144561_PDAC	Platelet	GSE144561	b	True				
+GSM4290904	Platelet			True	255047.0	18655	0.0	0.0	0.0	6	True	4	True	SingleR	Platelet	False	CD14 Mono	b_GSE144561_PDAC	Platelet	GSE144561	b	True				
+GSM4290905	CD14 Mono			True	427472.0	18884	0.0	0.0	0.0	6	True	5	True	SingleR	CD14 Mono	False	CD14 Mono	b_GSE144561_PDAC	PBMC types	GSE144561	b	True				
+GSM4290906	Platelet			True	84339.0	15235	0.108	0.46	0.115	6	True	3	True	SingleR	Platelet	False	HSPC	b_GSE144561_PDAC	Platelet	GSE144561	b	True				
+GSM4290907	Platelet			True	352514.0	17202	0.03	0.24	0.0	6	True	5	True	SingleR	Platelet	False	CTC	b_GSE144561_PDAC	Platelet	GSE144561	b	True				
+GSM4290908	Platelet			True	114047.0	9362	0.0	0.0	0.0	2	True	0	False	SingleR	Platelet	False	Platelet	b_GSE144561_PDAC	Platelet	GSE144561	b	True				
+GSM4290909	Platelet			True	181946.0	10129	0.0	0.0	0.0	4	True	3	True	SingleR	Platelet	False	CTC	b_GSE144561_PDAC	Platelet	GSE144561	b	True				
+GSM4290910	Platelet			True	74860.0	7087	0.018	0.0	0.0	4	True	1	False	SingleR	Platelet	False	HSPC	b_GSE144561_PDAC	Platelet	GSE144561	b	True				
+GSM4290911	Platelet			True	192091.0	8781	0.0	0.0	0.0	4	True	2	True	SingleR	Platelet	False	Platelet	b_GSE144561_PDAC	Platelet	GSE144561	b	True				
+GSM4290912	Platelet			True	173618.0	10241	0.016	0.0	0.0	4	True	1	False	SingleR	Platelet	False	CTC	b_GSE144561_PDAC	Platelet	GSE144561	b	True				
+GSM4290913	NK			True	1376373.0	11117	0.0	0.0	0.0	3	True	3	True	SingleR	NK	False	CD14 Mono	b_GSE144561_PDAC	PBMC types	GSE144561	b	True				
+GSM4290914	Platelet			True	1295777.0	9782	0.0	0.0	0.0	0	False	2	True	SingleR	Platelet	False	CTC	b_GSE144561_PDAC	Platelet	GSE144561	b	True				
+GSM4290915	Platelet			True	2450342.0	14969	0.0	0.0	0.0	5	True	2	True	SingleR	Platelet	False	Platelet	b_GSE144561_PDAC	Platelet	GSE144561	b	True				
+GSM4290916	Platelet			True	223986.0	13657	0.038	0.0	0.055	6	True	1	False	SingleR	Platelet	False	CTC	b_GSE144561_PDAC	Platelet	GSE144561	b	True				
+GSM4290917	Platelet			True	298139.0	14787	0.0	0.0	0.0	6	True	4	True	SingleR	Platelet	False	HSPC	b_GSE144561_PDAC	Platelet	GSE144561	b	True				
+GSM4290918	Platelet			True	3028600.0	12089	0.0	0.0	0.0	1	False	2	True	SingleR	Platelet	False	CD14 Mono	b_GSE144561_PDAC	Platelet	GSE144561	b	True				
+GSM4290919	Platelet			True	1295854.0	11402	0.0	0.0	0.0	4	True	2	True	SingleR	Platelet	False	CTC	b_GSE144561_PDAC	Platelet	GSE144561	b	True				
+GSM4290920	Platelet			True	658359.0	9420	0.0	0.0	0.0	2	True	1	False	SingleR	Platelet	False	CTC	b_GSE144561_PDAC	Platelet	GSE144561	b	True				
+GSM4290921	Platelet			True	390999.0	8636	0.0	0.0	0.0	2	True	1	False	SingleR	Platelet	False	CTC	b_GSE144561_PDAC	Platelet	GSE144561	b	True				
+GSM4290922	Platelet			True	477939.0	7161	0.0	0.0	0.0	1	False	2	True	SingleR	Platelet	False	CTC	b_GSE144561_PDAC	Platelet	GSE144561	b	True				
+GSM4290923	Platelet			True	660944.0	11334	0.0	0.0	0.0	2	True	1	False	SingleR	Platelet	False	CTC	b_GSE144561_PDAC	Platelet	GSE144561	b	True				
+GSM4290924	Platelet			True	1113599.0	11235	0.0	0.0	0.0	2	True	2	True	SingleR	Platelet	False	CTC	b_GSE144561_PDAC	Platelet	GSE144561	b	True				
+GSM4290925	CTC	False	endothelial flag; stromal flag; CTC score below cutoff; epithelial score below cutoff	True	142039.0	18204	0.014	0.0	0.032	6	True	3	True	SingleR	CTC	False	HSPC	b_GSE144561_PDAC	CTC not supported	GSE144561	b	True				
+GSM4290926	Platelet			True	234300.0	7854	0.0	0.0	0.0	1	False	2	True	SingleR	Platelet	False	CTC	b_GSE144561_PDAC	Platelet	GSE144561	b	True				
+GSM4290927	CTC	False	endothelial flag; stromal flag; CTC score below cutoff; epithelial score below cutoff	True	144175.0	18769	0.003	0.0	0.008	5	True	5	True	SingleR	CTC	False	HSPC	b_GSE144561_PDAC	CTC not supported	GSE144561	b	True				
+GSM4290928	CTC	False	endothelial flag; stromal flag; CTC score below cutoff; epithelial score below cutoff	True	163072.0	19297	0.0	0.0	0.0	6	True	4	True	SingleR	CTC	False	HSPC	b_GSE144561_PDAC	CTC not supported	GSE144561	b	True				
+GSM4290929	Eryth			True	29498.0	8577	0.0	0.0	0.0	3	True	2	True	SingleR	Eryth	False	HSPC	b_GSE144561_PDAC	PBMC types	GSE144561	b	True				
+GSM4290930	Eryth			True	114156.0	14446	0.0	0.0	0.0	5	True	2	True	SingleR	Eryth	False	HSPC	b_GSE144561_PDAC	PBMC types	GSE144561	b	True				
+GSM4290931	Platelet			True	215342.0	14816	0.029	0.0	0.0	6	True	3	True	SingleR	Platelet	False	HSPC	b_GSE144561_PDAC	Platelet	GSE144561	b	True				
+GSM4290932	Platelet			True	261047.0	15521	0.042	0.331	0.0	5	True	4	True	SingleR	Platelet	False	NK	b_GSE144561_PDAC	Platelet	GSE144561	b	True				
+GSM4290933	Platelet			True	301242.0	16986	0.0	0.0	0.0	5	True	4	True	SingleR	Platelet	False	NK	b_GSE144561_PDAC	Platelet	GSE144561	b	True				
+GSM4290934	Platelet			True	761459.0	18273	0.0	0.0	0.0	6	True	3	True	SingleR	Platelet	False	NK	b_GSE144561_PDAC	Platelet	GSE144561	b	True				
+GSM4290935	NK			True	127302.0	16863	0.0	0.0	0.0	6	True	4	True	SingleR	NK	False	HSPC	b_GSE144561_PDAC	PBMC types	GSE144561	b	True				
+GSM4290936	Eryth			True	90502.0	15142	0.0	0.0	0.0	6	True	5	True	SingleR	Eryth	False	HSPC	b_GSE144561_PDAC	PBMC types	GSE144561	b	True				
+GSM4290937	Platelet			True	171472.0	17718	0.0	0.0	0.0	4	True	3	True	SingleR	Platelet	False	NK	b_GSE144561_PDAC	Platelet	GSE144561	b	True				
+GSM4290938	Platelet			True	1529670.0	18705	0.0	0.0	0.0	6	True	5	True	SingleR	Platelet	False	CD14 Mono	b_GSE144561_PDAC	Platelet	GSE144561	b	True				
+GSM4290939	Platelet			True	67244.0	13824	0.0	0.0	0.0	5	True	2	True	SingleR	Platelet	False	HSPC	b_GSE144561_PDAC	Platelet	GSE144561	b	True				
+GSM4290940	NK			True	86752.0	14324	0.01	0.0	0.0	4	True	3	True	SingleR	NK	False	HSPC	b_GSE144561_PDAC	PBMC types	GSE144561	b	True				
+GSM4290941	Eryth			True	98943.0	14342	0.003	0.024	0.0	6	True	3	True	SingleR	Eryth	False	HSPC	b_GSE144561_PDAC	PBMC types	GSE144561	b	True				
+GSM4290942	Eryth			True	55409.0	13093	0.0	0.0	0.0	4	True	2	True	SingleR	Eryth	False	HSPC	b_GSE144561_PDAC	PBMC types	GSE144561	b	True				
+GSM4290943	Eryth			True	59557.0	13598	0.0	0.0	0.0	4	True	3	True	SingleR	Eryth	False	HSPC	b_GSE144561_PDAC	PBMC types	GSE144561	b	True				
+GSM4290944	CD14 Mono			True	91720.0	15643	0.0	0.0	0.0	5	True	2	True	SingleR	CD14 Mono	False	HSPC	b_GSE144561_PDAC	PBMC types	GSE144561	b	True				
+GSM4290945	CD14 Mono			True	67449.0	13802	0.0	0.0	0.0	4	True	2	True	SingleR	CD14 Mono	False	HSPC	b_GSE144561_PDAC	PBMC types	GSE144561	b	True				
+GSM4290946	Platelet			True	309258.0	13675	0.0	0.0	0.0	4	True	3	True	SingleR	Platelet	False	CD14 Mono	b_GSE144561_PDAC	Platelet	GSE144561	b	True				
+GSM4290947	Platelet			True	803063.0	14348	0.0	0.0	0.0	2	True	2	True	SingleR	Platelet	False	CD14 Mono	b_GSE144561_PDAC	Platelet	GSE144561	b	True				
+GSM4290948	Platelet			True	686611.0	20167	0.0	0.0	0.0	6	True	4	True	SingleR	Platelet	False	Platelet	b_GSE144561_PDAC	Platelet	GSE144561	b	True				
+GSM4290949	Platelet			True	209299.0	18238	0.0	0.0	0.0	5	True	4	True	SingleR	Platelet	False	NK	b_GSE144561_PDAC	Platelet	GSE144561	b	True				
+GSM4290950	Platelet			True	381261.0	18727	0.0	0.0	0.0	6	True	4	True	SingleR	Platelet	False	CTC	b_GSE144561_PDAC	Platelet	GSE144561	b	True				
+GSM4290951	Platelet			True	572066.0	18368	0.0	0.0	0.0	6	True	4	True	SingleR	Platelet	False	Platelet	b_GSE144561_PDAC	Platelet	GSE144561	b	True				
+GSM4290952	Platelet			True	609323.0	17512	0.0	0.0	0.0	6	True	4	True	SingleR	Platelet	False	CD14 Mono	b_GSE144561_PDAC	Platelet	GSE144561	b	True				
+GSM4290953	Platelet			True	249200.0	16822	0.0	0.0	0.0	6	True	4	True	SingleR	Platelet	False	CTC	b_GSE144561_PDAC	Platelet	GSE144561	b	True				
+GSM4290954	Platelet			True	371759.0	17209	0.0	0.0	0.0	5	True	5	True	SingleR	Platelet	False	Platelet	b_GSE144561_PDAC	Platelet	GSE144561	b	True				
+GSM4290955	Platelet			True	373747.0	18246	0.0	0.0	0.0	5	True	4	True	SingleR	Platelet	False	CTC	b_GSE144561_PDAC	Platelet	GSE144561	b	True				
+GSM3122780	Platelet			True	1997185.0	30002	0.052	0.0	0.118	6	True	5	True	SingleR	Platelet	False	HSPC	b_GSE113890	Platelet	GSE113890	b	True				
+GSM3122781	Platelet			True	1511365.0	21487	0.044	0.0	0.1	5	True	3	True	SingleR	Platelet	False	B naive	b_GSE113890	Platelet	GSE113890	b	True				
+GSM3122782	dnT			True	1210172.0	22677	0.0	0.0	0.0	5	True	3	True	SingleR	dnT	False	HSPC	b_GSE113890	PBMC types	GSE113890	b	True				
+GSM3122783	Platelet			True	2885974.0	28932	0.0	0.0	0.0	5	True	4	True	SingleR	Platelet	False	HSPC	b_GSE113890	Platelet	GSE113890	b	True				
+GSM3122784	Eryth			True	2610288.0	14179	0.11	0.0	0.252	3	True	4	True	SingleR	Eryth	False	B naive	b_GSE113890	PBMC types	GSE113890	b	True				
+GSM3122785	CD14 Mono			True	4639215.0	22653	0.057	0.0	0.13	5	True	4	True	SingleR	CD14 Mono	False	CTC	b_GSE113890	PBMC types	GSE113890	b	True				
+GSM3122786	CTC	False	endothelial flag; stromal flag; CTC score below cutoff; epithelial score below cutoff	True	2244228.0	37619	0.033	0.0	0.076	6	True	5	True	SingleR	CTC	True	HSPC	b_GSE113890	CTC not supported	GSE113890	b	True				
+GSM3122787	CD14 Mono			True	2511152.0	20224	0.057	0.0	0.129	5	True	4	True	SingleR	CD14 Mono	False	CTC	b_GSE113890	PBMC types	GSE113890	b	True				
+GSM3122788	CD14 Mono			True	2489671.0	4710	0.154	0.416	0.232	1	False	1	False	SingleR	CD14 Mono	False	CTC	b_GSE113890	PBMC types	GSE113890	b	True				
+GSM3122789	CD14 Mono			True	1005150.0	27304	0.0	0.0	0.0	5	True	4	True	SingleR	CD14 Mono	False	CTC	b_GSE113890	PBMC types	GSE113890	b	True				
+GSM3122790	Platelet			True	2078669.0	9578	0.0	0.0	0.0	5	True	3	True	SingleR	Platelet	False	CTC	b_GSE113890	Platelet	GSE113890	b	True				
+GSM3122791	CD14 Mono			True	5428791.0	15408	0.045	0.0	0.0	4	True	2	True	SingleR	CD14 Mono	False	CD14 Mono	b_GSE113890	PBMC types	GSE113890	b	True				
+GSM3122792	Platelet			True	424541.0	40846	0.0	0.0	0.0	6	True	5	True	SingleR	Platelet	False	CD4 TCM	b_GSE113890	Platelet	GSE113890	b	True				
+GSM3122793	Eryth			True	6084432.0	20558	0.0	0.0	0.0	5	True	4	True	SingleR	Eryth	False	CD4 TCM	b_GSE113890	PBMC types	GSE113890	b	True				
+GSM3122794	dnT			True	2847713.0	17104	0.01	0.0	0.0	3	True	2	True	SingleR	dnT	False	HSPC	b_GSE113890	PBMC types	GSE113890	b	True				
+GSM3122795	CD14 Mono			True	73001.0	14453	0.002	0.0	0.0	4	True	2	True	SingleR	CD14 Mono	False	CD4 TCM	b_GSE113890	PBMC types	GSE113890	b	True				
+GSM3122796	Platelet			True	1708398.0	34041	0.0	0.0	0.0	5	True	5	True	SingleR	Platelet	False	CD4 TCM	b_GSE113890	Platelet	GSE113890	b	True				
+GSM3122797	CTC	False	endothelial flag; stromal flag; epithelial score below cutoff	True	1128671.0	39260	0.06	0.0	0.0	6	True	5	True	SingleR	CTC	False	CD4 TCM	b_GSE113890	CTC not supported	GSE113890	b	True				
+GSM3122798	CD14 Mono			True	652992.0	14255	0.0	0.0	0.0	4	True	2	True	SingleR	CD14 Mono	False	HSPC	b_GSE113890	PBMC types	GSE113890	b	True				
+GSM3122799	Platelet			True	2764798.0	19264	0.0	0.0	0.0	3	True	4	True	SingleR	Platelet	False	HSPC	b_GSE113890	Platelet	GSE113890	b	True				
+GSM3122800	Platelet			True	8034848.0	11696	0.0	0.0	0.0	2	True	1	False	SingleR	Platelet	False	CTC	b_GSE113890	Platelet	GSE113890	b	True				
+GSM3122801	CTC	False	endothelial flag; stromal flag; CTC score below cutoff; epithelial score below cutoff	True	2512835.0	48733	0.019	0.0	0.042	6	True	5	True	SingleR	CTC	False	CD4 TCM	b_GSE113890	CTC not supported	GSE113890	b	True				
+GSM3122802	CD14 Mono			True	4753934.0	30856	0.022	0.0	0.0	6	True	4	True	SingleR	CD14 Mono	False	CTC	b_GSE113890	PBMC types	GSE113890	b	True				
+GSM3122803	CD14 Mono			True	3815374.0	25414	0.0	0.0	0.0	5	True	4	True	SingleR	CD14 Mono	False	CD4 TCM	b_GSE113890	PBMC types	GSE113890	b	True				
+GSM3122804	CD14 Mono			True	1880312.0	19647	0.055	0.436	0.0	6	True	3	True	SingleR	CD14 Mono	False	CD4 TCM	b_GSE113890	PBMC types	GSE113890	b	True				
+GSM3122805	Platelet			True	2723888.0	16754	0.0	0.0	0.0	4	True	4	True	SingleR	Platelet	False	CTC	b_GSE113890	Platelet	GSE113890	b	True				
+GSM3122806	CD14 Mono			True	581525.0	6951	0.0	0.0	0.0	2	True	3	True	SingleR	CD14 Mono	False	CTC	b_GSE113890	PBMC types	GSE113890	b	True				
+GSM2792486	Platelet			True	3729991.0	20028	0.0	0.0	0.0	6	True	5	True	SingleR	Platelet	False	CTC	b_GSE104209	Platelet	GSE104209	b	True				
+GSM2792487	Platelet			True	2698115.0	20429	0.0	0.0	0.0	6	True	5	True	SingleR	Platelet	False	CTC	b_GSE104209	Platelet	GSE104209	b	True				
+GSM2792488	Platelet			True	3566464.0	21086	0.0	0.0	0.0	6	True	5	True	SingleR	Platelet	False	CTC	b_GSE104209	Platelet	GSE104209	b	True				
+GSM2792489	Platelet			True	3982843.0	15953	0.0	0.0	0.0	5	True	2	True	SingleR	Platelet	False	CTC	b_GSE104209	Platelet	GSE104209	b	True				
+GSM2792490	Platelet			True	4759994.0	23380	0.0	0.0	0.0	6	True	5	True	SingleR	Platelet	False	CTC	b_GSE104209	Platelet	GSE104209	b	True				
+GSM2792491	Platelet			True	4320143.0	20958	0.0	0.0	0.0	6	True	5	True	SingleR	Platelet	False	CTC	b_GSE104209	Platelet	GSE104209	b	True				
+GSM2792492	Platelet			True	4509092.0	17478	0.0	0.0	0.0	6	True	2	True	SingleR	Platelet	False	CTC	b_GSE104209	Platelet	GSE104209	b	True				
+GSM2792493	Platelet			True	2094121.0	13638	0.0	0.0	0.0	3	True	3	True	SingleR	Platelet	False	CTC	b_GSE104209	Platelet	GSE104209	b	True				
+GSM2792494	Platelet			True	989908.0	6798	0.0	0.0	0.0	1	False	1	False	SingleR	Platelet	False	CTC	b_GSE104209	Platelet	GSE104209	b	True				
+GSM2792495	Platelet			True	763449.0	11779	0.0	0.0	0.0	1	False	0	False	SingleR	Platelet	False	CTC	b_GSE104209	Platelet	GSE104209	b	True				
+GSM2792496	Platelet			True	4051266.0	22944	0.0	0.0	0.0	6	True	5	True	SingleR	Platelet	False	CD14 Mono	b_GSE104209	Platelet	GSE104209	b	True				
+GSM2792497	Platelet			True	905231.0	22469	0.0	0.0	0.0	6	True	4	True	SingleR	Platelet	False	CTC	b_GSE104209	Platelet	GSE104209	b	True				
+GSM4290875	Platelet			True	448477.0	16763	0.0	0.0	0.0	5	True	3	True	SingleR	Platelet	False	CD14 Mono	c_GSE144561_HD	Platelet	GSE144561	c	True				
+GSM4290876	Platelet			True	550786.0	17462	0.0	0.0	0.0	4	True	3	True	SingleR	Platelet	False	Platelet	c_GSE144561_HD	Platelet	GSE144561	c	True				
+GSM4290877	Platelet			True	544898.0	16084	0.0	0.0	0.0	6	True	3	True	SingleR	Platelet	False	NK	c_GSE144561_HD	Platelet	GSE144561	c	True				
+GSM4290878	Platelet			True	1424948.0	19514	0.0	0.0	0.0	5	True	4	True	SingleR	Platelet	False	NK	c_GSE144561_HD	Platelet	GSE144561	c	True				
+GSM4290879	Platelet			True	921596.0	18023	0.0	0.0	0.0	6	True	2	True	SingleR	Platelet	False	CTC	c_GSE144561_HD	Platelet	GSE144561	c	True				
+GSM4290880	NK			True	530917.0	17393	0.0	0.0	0.0	6	True	3	True	SingleR	NK	False	NK	c_GSE144561_HD	PBMC types	GSE144561	c	True				
+GSM4290881	Platelet			True	1264715.0	13016	0.0	0.0	0.0	5	True	1	False	SingleR	Platelet	False	CTC	c_GSE144561_HD	Platelet	GSE144561	c	True				
+GSM4290882	CD14 Mono			True	1657609.0	19933	0.0	0.0	0.0	6	True	4	True	SingleR	CD14 Mono	False	CD14 Mono	c_GSE144561_HD	PBMC types	GSE144561	c	True				
+GSM4290883	Platelet			True	198672.0	18370	0.0	0.0	0.0	5	True	4	True	SingleR	Platelet	False	NK	c_GSE144561_HD	Platelet	GSE144561	c	True				
+GSM4290884	CD14 Mono			True	466572.0	16791	0.0	0.0	0.0	5	True	4	True	SingleR	CD14 Mono	False	CD14 Mono	c_GSE144561_HD	PBMC types	GSE144561	c	True				
+GSM4290885	Platelet			True	1325025.0	19480	0.0	0.0	0.0	5	True	4	True	SingleR	Platelet	False	CTC	c_GSE144561_HD	Platelet	GSE144561	c	True				
+GSM4290886	Platelet			True	451450.0	17065	0.0	0.0	0.0	6	True	5	True	SingleR	Platelet	False	CTC	c_GSE144561_HD	Platelet	GSE144561	c	True				
+GSM4290887	Platelet			True	347862.0	16395	0.0	0.0	0.0	4	True	5	True	SingleR	Platelet	False	Platelet	c_GSE144561_HD	Platelet	GSE144561	c	True				
+GSM4290888	Platelet			True	706547.0	16460	0.0	0.0	0.0	5	True	3	True	SingleR	Platelet	False	CTC	c_GSE144561_HD	Platelet	GSE144561	c	True				
+GSM4290889	Platelet			True	408867.0	15962	0.0	0.0	0.0	6	True	0	False	SingleR	Platelet	False	CTC	c_GSE144561_HD	Platelet	GSE144561	c	True				
+GSM4290890	Platelet			True	370364.0	16490	0.034	0.27	0.0	6	True	3	True	SingleR	Platelet	False	Platelet	c_GSE144561_HD	Platelet	GSE144561	c	True				
+GSM4290891	Platelet			True	421126.0	17760	0.0	0.0	0.0	4	True	2	True	SingleR	Platelet	False	NK	c_GSE144561_HD	Platelet	GSE144561	c	True				
+GSM4290892	CD14 Mono			True	495175.0	14936	0.0	0.0	0.0	4	True	3	True	SingleR	CD14 Mono	False	CD14 Mono	c_GSE144561_HD	PBMC types	GSE144561	c	True				
+GSM4290893	CD14 Mono			True	625288.0	16721	0.0	0.0	0.0	5	True	1	False	SingleR	CD14 Mono	True	CD14 Mono	c_GSE144561_HD	PBMC types	GSE144561	c	True				
+GSM4290894	Platelet			True	355216.0	15541	0.0	0.0	0.0	5	True	3	True	SingleR	Platelet	False	CTC	c_GSE144561_HD	Platelet	GSE144561	c	True				
+GSM4290895	Platelet			True	2036666.0	17739	0.0	0.0	0.0	6	True	4	True	SingleR	Platelet	False	Platelet	c_GSE144561_HD	Platelet	GSE144561	c	True				
+GSM5848408	CTC	False	stromal flag	True	16786788.0	20299	0.222	0.808	0.139	1	False	2	True	SingleR	CTC	False		d	CTC not supported	GSE180097	d	True				
+GSM5848409	CTC	False	stromal flag	True	13907641.0	22729	0.285	0.86	0.141	1	False	2	True	SingleR	CTC	False		d	CTC not supported	GSE180097	d	True				
+GSM5848410	CTC	False	endothelial flag	True	14806334.0	19736	0.227	0.876	0.134	2	True	1	False	SingleR	CTC	False		d	CTC not supported	GSE180097	d	True				
+GSM5848411	CTC	True	supported	True	14837450.0	21069	0.282	0.909	0.138	1	False	1	False	SingleR	CTC	False		d	supported CTC	GSE180097	d	True				
+GSM5848412	CTC	True	supported	True	18023739.0	20012	0.271	0.883	0.141	1	False	0	False	SingleR	CTC	False		d	supported CTC	GSE180097	d	True				
+GSM5848413	CTC	False	endothelial flag; stromal flag	True	15849027.0	19695	0.217	0.887	0.121	3	True	3	True	SingleR	CTC	False		d	CTC not supported	GSE180097	d	True				
+GSM5848414	CTC	False	endothelial flag; stromal flag	True	9833489.0	20130	0.232	0.897	0.137	2	True	2	True	SingleR	CTC	False		d	CTC not supported	GSE180097	d	True				
+GSM5848415	CTC	False	endothelial flag; stromal flag	True	19333325.0	25449	0.258	0.84	0.139	3	True	2	True	SingleR	CTC	False		d	CTC not supported	GSE180097	d	True				
+GSM5848416	CTC	False	endothelial flag	True	10010192.0	23224	0.248	0.84	0.137	2	True	1	False	SingleR	CTC	False		d	CTC not supported	GSE180097	d	True				
+GSM5848417	CTC	False	endothelial flag	True	17150948.0	22602	0.277	0.852	0.138	3	True	1	False	SingleR	CTC	False		d	CTC not supported	GSE180097	d	True				
+GSM5848418	CTC	False	endothelial flag; stromal flag	True	19102842.0	21504	0.248	0.853	0.138	2	True	2	True	SingleR	CTC	False		d	CTC not supported	GSE180097	d	True				
+GSM5848419	CTC	False	endothelial flag; stromal flag	True	15049779.0	23379	0.218	0.845	0.13	3	True	3	True	SingleR	CTC	False		d	CTC not supported	GSE180097	d	True				
+GSM5848420	CTC	False	endothelial flag	True	17531670.0	21002	0.268	0.86	0.14	2	True	1	False	SingleR	CTC	False		d	CTC not supported	GSE180097	d	True				
+GSM5848421	CTC	False	endothelial flag	True	12274804.0	19434	0.236	0.884	0.138	2	True	0	False	SingleR	CTC	False		d	CTC not supported	GSE180097	d	True				
+GSM5848422	CTC	False	endothelial flag; stromal flag	True	16335366.0	20869	0.271	0.822	0.249	2	True	2	True	SingleR	CTC	False		d	CTC not supported	GSE180097	d	True				
+GSM5848423	CTC	False	endothelial flag	True	6329930.0	18752	0.273	0.876	0.138	2	True	0	False	SingleR	CTC	False		d	CTC not supported	GSE180097	d	True				
+GSM5848424	CTC	False	endothelial flag	True	19129982.0	23021	0.274	0.845	0.14	4	True	1	False	SingleR	CTC	False		d	CTC not supported	GSE180097	d	True				
+GSM3611023	CTC	False	endothelial flag	True	1448784.34145662	13080	0.215	0.881	0.133	2	True	1	False	SingleR	CTC	False		d	CTC not supported	GSE126669	d	True				

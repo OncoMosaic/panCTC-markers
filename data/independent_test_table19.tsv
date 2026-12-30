@@ -1,0 +1,10 @@
+group	accession	cancer_of_origin	profiles	enrichment	source_reported	admitted_by_tier	count_basis	background_removed	after_background_rule	qc_passed	deposited_qc_passed	ctceek_analysed	T1_supported_CTC	T1_platelet_coated_CTC	T1_CTC_not_supported	T1_Platelet	T1_PBMC_types	T1_other	T1_PBMC_type_labels	T2_aneuploid_by_both	T2_discordant	T2_diploid_by_both	T3
+a	GSE198291	Lung	CTCs of one patient, one cell per sample (PT1_CTC1-16)	Not stated	16	16	Realigned (GENCODE 47), all-gene counts	0	16	14	14	14	1	0	4	9	0	0		0	0	14	not applicable (fewer than 8 aneuploid by both)
+a	GSE186288	Breast	Single CTCs from 6 patients	ClearCell FX; Polaris (Fluidigm)	81	81	Realigned (GENCODE 47), all-gene counts	78	3	2	81	2	0	0	0	0	2	0	CD8 TEM 1; CD14 Mono 1	0	0	2	not applicable (fewer than 8 aneuploid by both)
+b	GSE144561	Pancreas	Pools: CTC-iChip-purified fractions, localized or metastatic PDAC	CTC-iChip	60	60	Deposited counts			60	60	60	0	0	3	43	14	0	Eryth 6; CD14 Mono 5; NK 3				
+b	GSE113890	Breast	Pools: Parsortix-enriched CTC fraction of peripheral blood, one per blood sample; patients with stage IV disease	Parsortix (ANGLE)	27	27	Deposited counts			27	27	27	0	0	3	9	15	0	CD14 Mono 11; dnT 2; Eryth 2				
+b	GSE104209	Prostate	Pools: CTC-iChip-enriched fractions (blood fresh or stored 24-72 h)	CTC-iChip	12	12	Deposited counts			12	12	12	0	0	0	12	0	0					
+c	GSE144561	None (healthy donors)	Pools: CTC-iChip-purified fractions from healthy donors (negative controls)	CTC-iChip	21	21	Deposited counts			21	21	21	0	0	0	16	5	0	CD14 Mono 4; NK 1				
+d	GSE180097	Breast	Pools of 10-20 CTCs or CTC clusters from mice with MDA-MB-231-LM2 xenografts (reference)	CellCelector	17	17	Deposited counts			17	17	17	2	0	15	0	0	0					
+d	GSE126669	Breast	One CTC from a mouse with an MDA-MB-231-LM2 xenograft (reference)	CellCelector	1	1	Deposited values (length-scaled TPM)			1	1	1	0	0	1	0	0	0					
+-	GSE115501	Prostate	Single CTCs cultured for one week as tumorspheres	Ficoll; culture	136	0	Not scored (cultured)				135												

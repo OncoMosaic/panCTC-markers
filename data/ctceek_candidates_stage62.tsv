@@ -1,0 +1,10 @@
+kind	unit	n	labelled_CTC	labelled_Platelet	supported	unsupported_CTC_or_Platelet	fail_CTC_score	fail_epithelial_score	fail_endothelial_flag	fail_stromal_flag	fail_QC	supported_platelet_rich_n	supported_platelet_rich_pct_EPCAM	supported_platelet_rich_median_markers_detected
+candidate class	high-confidence CTC	252	249	1	234	16	2	12	2	2	0			
+candidate class	stable co-clustered CTC	134	96	22	75	43	21	33	5	3	3			
+candidate class	borderline	67	29	27	26	30	10	22	6	3	3			
+candidate class	platelet-rich	564	84	457	79	462	396	409	17	3	155	79	82.3	11
+candidate class	grouped with PBMCs	44	0	1	0	1	1	1	0	0	0			
+cell line	BR16	247	247	0	243	4	0	0	2	3	0			
+cell line	Brx50	6	6	0	6	0	0	0	0	0	0			
+cell line	Br61	2	2	0	2	0	0	0	0	0	0			
+cell line	MDA-MB-231-LM2	171	171	0	134	37	0	11	22	7	0			

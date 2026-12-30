@@ -1,0 +1,7 @@
+# folders of this system (copy config.local.example.R)
+/config.local.R
+# files of the working folder that are not part of the repository: settings files (names beginning with a dot), working notes, a script outside the paper's pipeline
+/.*
+!/.gitignore
+/BRIEF_*.md
+/integration/40_validation_omitted_studies.R

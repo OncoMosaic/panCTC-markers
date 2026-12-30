@@ -1,0 +1,31 @@
+# md5 of the inputs and outputs of the independent test (Stage 55) and of Supplementary Fig. 1 (Stage 56), at the time of the build
+# paths that begin with WORK_DIR/ are relative to WORK_DIR of config.local.R; the others to this folder
+b90f32dc35e72118747d9426ff9ef804  WORK_DIR/realign/all/stage55/out/set371_geo_annotation.tsv
+fc0878558a88e0d6dcdd8ec7d5ddb361  WORK_DIR/realign/all/stage55/out/per_profile_source.tsv
+7500419dd80922d9b6601297956633e1  WORK_DIR/realign/all/stage55b/out_counts/profiles55_status.tsv
+56b527669bfd9d58c8b3bac008549c15  WORK_DIR/realign/all/stage55d/t2/t2_calls.tsv
+42feddb96fd448b4079f609e7a9d6bcc  WORK_DIR/realign/all/stage55d/t3/t3_applicability.tsv
+1f2bbc4a22b82e2ba9449691c865a876  WORK_DIR/realign/all/stage55d/t1/reference_labels.txt
+91516fbefb13f9589f8b3eab678553e9  WORK_DIR/realign/all/stage55d/t1/out/a_test16.csv
+938d9a5cecd89e90a928adb9e655b479  WORK_DIR/realign/all/stage55d/t1/out/b_GSE144561_PDAC.csv
+edc885756dc32bbf72d08c50ecfb6eda  WORK_DIR/realign/all/stage55d/t1/out/b_GSE113890.csv
+d107c0cb11b26f06f629b2d21ea22951  WORK_DIR/realign/all/stage55d/t1/out/b_GSE104209.csv
+275ec5e7ca81fe0178284417da760891  WORK_DIR/realign/all/stage55d/t1/out/c_GSE144561_HD.csv
+670b8df9c03b876fd755775905725018  WORK_DIR/realign/all/stage55d/t1/out_noanchor/d_GSE180097_GSE126669.csv
+1f08b4a6246c77cf352e6b8521da8581  WORK_DIR/realign/all/stage55c/inputs_deposited/b_GSE144561_PDAC_meta.tsv
+5687924d6a0b6dc88e22b3e12172088e  WORK_DIR/realign/all/stage55c/inputs_deposited/b_GSE113890_meta.tsv
+d78c44e46b5f9ba85c6c1a2d4f42802d  WORK_DIR/realign/all/stage55c/inputs_deposited/b_GSE104209_meta.tsv
+2489b0eaecfc7b32f2dc91736afdccb9  WORK_DIR/realign/all/stage55c/inputs_deposited/c_GSE144561_HD_meta.tsv
+0aa7e93f56c906b02cb80984e3be2222  WORK_DIR/realign/all/stage55c/inputs_deposited/d_GSE180097_meta.tsv
+23e7ea4e7d4963926a26ccc35edc5a65  WORK_DIR/realign/all/stage55c/inputs_deposited/d_GSE126669_meta.tsv
+9bb99a0155a9982ea1e346de75bda353  WORK_DIR/realign/all/stage55b/out_counts/counts55_gencode47.tsv.gz
+ab7b9052dd09f798f17739c598ddc343  WORK_DIR/realign/all/stage55b/out_counts/counts55_gencode47_V3pc.tsv.gz
+ffdc75b843c63f3bf000a248e88814de  WORK_DIR/realign/all/stage55d/t2/t2_paper1061_comparison.tsv
+6c9593c1e5d385bacd8ad025a3aea790  WORK_DIR/realign/all/stage55d/t3/t3_profile_measures.tsv
+0beb49c1d6c0707662ac166ca200a855  WORK_DIR/realign/all/stage55d/t2/compare/t2_by_paper_class.tsv
+73d3bc6201e5f56dd34fe8aae78924ca  WORK_DIR/realign/all/stage56/out/per_library56.tsv
+4e322fb5a1bd4e1985068bb63b0796f4  WORK_DIR/realign/all/stage56/out/posthoc_bin_concentration.tsv
+e0ae3456c5b32be3e78d88b12148c72e  WORK_DIR/realign/all/stage56/out/manifest56.tsv
+977888ec911f14e484e84faf81681547  ../../data/independent_test_table19.tsv
+1beba176580a46e258e8692e7a28a211  ../../data/independent_test_profiles.tsv
+c2f37c2ae4da9a640206a99a80eccf77  ../../data/library_content_stage56.tsv
