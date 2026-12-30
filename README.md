@@ -320,4 +320,4 @@ MIT (see `LICENSE`).
 
 ## Contributors
 
-Stefano Volinia conceived and designed the study. Anna Terrazzan, Pietro Ancona, Francesca P. Carbone, Pachara Trevisan, Ewa A. Szymanek, Jeffrey Palatini, Tomasz S. Kamiński and Stefano Volinia collected the data and performed the analysis.
+Stefano Volinia conceived and designed the study. Anna Terrazzan, Pietro Ancona, Francesca P. Carbone, Pachara Trevisan, Ewa A. Szymanek, Jeffrey Palatini, Tomasz S. Kaminski and Stefano Volinia collected the data and performed the analysis.
